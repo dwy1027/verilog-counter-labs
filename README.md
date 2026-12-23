@@ -1,6 +1,8 @@
 # Verilog counter labs
 
-Two academic Verilog exercises that implement the same 4-bit counter. Each lab has RTL, a testbench, and a Quartus II project targeting a Cyclone II `EP2C35F672C6` device.
+This is a university course (classroom) project. Two Verilog exercises implement the same 4-bit counter. Each lab has RTL, a testbench, and a Quartus II project targeting a Cyclone II `EP2C35F672C6` device.
+
+Course PDFs, assignment specs, and other instructor-provided files belong in this repository and are kept as course-provided material. This snapshot currently contains the lab sources and Quartus project files only; no course PDFs or assignment specs were present in the repository history.
 
 ## What the design does
 
@@ -70,4 +72,4 @@ Quartus synthesis, place-and-route, and FPGA programming have not been re-run fo
 
 ## Status
 
-This is coursework archive material. The RTL is a small complete counter. The testbenches are stimulus-only. Automatic self-checking tests are unfinished. Hardware results are not included.
+This is a university course (classroom) project. The RTL is a small complete counter. The testbenches are stimulus-only. Automatic self-checking tests are unfinished. Hardware results are not included. Course-provided files stay in the tree.
